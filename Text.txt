@@ -1,0 +1,8 @@
+f1-league-2025
+  /public
+    index.html
+    classifica.css
+    classifica.js
+  /data
+    piloti.json
+    scuderie.json

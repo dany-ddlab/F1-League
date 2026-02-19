@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "numero": 16,
+    "nickname": "LEONARDO",
+    "scuderia": "Scuderia Ferrari",
+    "punti": 90,
+    "trend": "up"
+  },
+  {
+    "id": 2,
+    "numero": 8,
+    "nickname": "DANITZU",
+    "scuderia": "Haas",
+    "punti": 63,
+    "trend": "up"
+  },
+  {
+    "id": 3,
+    "numero": 44,
+    "nickname": "FERRARISTA_16_44",
+    "scuderia": "Alpine",
+    "punti": 59,
+    "trend": "down"
+  }
+]
